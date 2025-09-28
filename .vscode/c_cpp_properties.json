@@ -1,0 +1,67 @@
+// {
+//     "configurations": [
+//         {
+//             "name": "Win32",
+//             "compilerPath": "C:/Mingw/bin/g++.exe",
+//             "intelliSenseMode": "windows-gcc-x64",
+//             "cStandard": "c11",
+//             "cppStandard": "c++17",
+//             "includePath": [
+//                 "${workspaceFolder}/**",
+//                 "C:/Users/User/Downloads/curl-8.16.0_3-win64-mingw/include"
+//             ],
+//             "browse": {
+//                 "path": [
+//                     "${workspaceFolder}",
+//                     "C:/Users/User/Downloads/curl-8.16.0_3-win64-mingw/include"
+//                 ],
+//                 "limitSymbolsToIncludedHeaders": true
+//             }
+//         }
+//     ],
+//     "version": 4,
+//     "includePath": [
+//             "${workspaceFolder}/**",
+//             "C:/Program Files (x86)/Windows Kits/10/Include/10.0.22621.0/um",
+//             "C:/Program Files (x86)/Windows Kits/10/Include/10.0.22621.0/shared",
+//             "C:/Program Files (x86)/Windows Kits/10/Include/10.0.22621.0/ucrt"
+//     ],
+//     "browse": {
+//         "path": [
+//             "${workspaceFolder}",
+//             "C:/Program Files (x86)/Windows Kits/10/Include/10.0.22621.0/um",
+//             "C:/Program Files (x86)/Windows Kits/10/Include/10.0.22621.0/shared",
+//             "C:/Program Files (x86)/Windows Kits/10/Include/10.0.22621.0/ucrt"
+//     ],
+//     "limitSymbolsToIncludedHeaders": true
+// }
+
+// }
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "compilerPath": "C:/Mingw/bin/g++.exe",       // Change if your g++ is elsewhere
+            "intelliSenseMode": "windows-gcc-x64",
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "includePath": [
+                "${workspaceFolder}/**",                 // include project headers
+                "C:/Mingw/include",                      // MinGW standard headers
+                "C:/Mingw/lib/gcc/mingw32/12.2.0/include/c++"  // adjust GCC version path
+            ],
+            "browse": {
+                "path": [
+                    "${workspaceFolder}",
+                    "C:/Mingw/include",
+                    "C:/Mingw/lib/gcc/mingw32/12.2.0/include/c++"
+                ],
+                "limitSymbolsToIncludedHeaders": true
+            }
+        }
+    ],
+    "version": 4
+}
+
+
+//c:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\winhttp.h

@@ -1,0 +1,85 @@
+Why using winHTTP;
+
+        -> No Extra Libcurl dev pack required.(I tried to setup curl, works in CMD but for SOME reason it doesn't go with vscode... I really couldn't figure out what happened, so I switched curl with winHTTP,,chatgpt helped me)
+
+        ->works on windows 11 out of the box(I think it is part of the windows eco-sys)
+        
+        ->supports both HTTP & HTTPS;
+
+        ->easy to call from c++ and write response to file.
+
+
+I replace get_page function with a WinHTTP implementation that: 
+
+        ->Parses the URL,
+        
+        -> opens a session,
+
+        ->Sends a GET,
+
+        ->Reads the response in a loop,
+
+        ->Writes bytes to the requested file;
+
+
+What this project does: 
+
+        ->Launches
+
+
+What it does wrong:
+        
+        -> ll three threads (t1, t2, t3) are writing to the same file (1.txt), and they don’t coordinate file access. That means:
+
+        The contents will keep getting overwritten (each new page replaces the old one).
+
+        By the end of execution, 1.txt contains only the HTML of the very last page that finished writing, not all the pages visited.
+
+        Depending on timing, it could be tofugu.com, github.com, or codeforces.com (or one of their recursive links).
+
+
+Opportunities of This Project:
+        
+        ->In-Memory Fetching
+
+        ->Robust HTML Parsing
+
+        ->URL Normalization
+
+        ->Thread-Safe Frontier & Visited Set
+
+        ->Politeness & Per-Host Concurrency
+
+        ->Pluggable Extractors
+
+        ->Storage/Persistance
+
+        ->Headless browser supports
+
+        ->Modular Architecture & API
+
+        ->Monitoring & Observability
+
+        ->Security & Legal
+
+        ->Packaging & Portability
+
+
+Advanced Features for a full product:
+
+        ->Distributed Crawling
+
+        ->Content Deduplication & canonicalization
+
+        ->Incremental Crawling & Change Detection
+
+        ->Search/Index Capability
+
+        ->User Interface
+
+        ->Scraping-as-a-Service
+
+
+
+
+
